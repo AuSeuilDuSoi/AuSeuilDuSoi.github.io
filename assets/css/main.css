@@ -2679,9 +2679,68 @@ input, select, textarea {
 				color: inherit;
 			}
 
+/* Accueil */
+
+	.home-intro {
+		color: #fff;
+		text-align: left;
+	}
+
+	#header .home-intro h1 {
+		color: inherit;
+		font-size: 1.7em;
+		font-weight: 700;
+	}
+
+	.home-intro p {
+		line-height: 1.5;
+		margin-bottom: 0.85em;
+	}
+
+	.home-intro .home-tagline {
+		font-size: 1.15em;
+	}
+
+	.home-intro .intro-actions {
+		flex-wrap: wrap;
+		row-gap: 0.65em;
+		margin-bottom: 0;
+	}
+
+	.home-intro .intro-actions li {
+		padding-top: 0;
+	}
+
+	.home-intro .intro-actions .button {
+		color: #fff !important;
+		min-width: 0;
+		padding-inline: 0.75em;
+		border-color: rgba(255,255,255,.65);
+	}
+
+
+	@media screen and (min-width: 981px) {
+		#header.home-header {
+			overflow-y: auto;
+		}
+	}
+
+	@media screen and (min-width: 981px) and (max-height: 800px) {
+		#header.home-header {
+			padding-top: 2em;
+			padding-bottom: 1em;
+		}
+
+		#header.home-header .image.avatar {
+			max-height: 130px;
+			max-width: 130px;
+		}
+	}
+
 /* Main */
 
 	#main {
+		color: #606060;
 		margin-left: 35%;
 		max-width: 54em;
 		padding: 8em 4em 4em 4em;
@@ -2699,6 +2758,14 @@ input, select, textarea {
 				margin-top: 0;
 				padding-top: 0;
 			}
+
+	#main a:not(.button) {
+		color: #236a58;
+	}
+
+	#main a:not(.button):hover {
+		color: #184a3d !important;
+	}
 
 /* Poptrox */
 
